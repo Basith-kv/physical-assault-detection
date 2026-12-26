@@ -29,7 +29,7 @@ Recall matters most here, because a missed assault is worse than a false alarm. 
 
 ## Dataset
 
-[Real Life Violence Situations Dataset](https://www.kaggle.com/) on Kaggle (1000 Violence and 951 Non-Violence videos used). The data is not included in this repository. Download it and place it in:
+[Real Life Violence Situations Dataset](https://www.kaggle.com/datasets/mohamedmustafa/real-life-violence-situations-dataset) on Kaggle (1000 Violence and 951 Non-Violence videos used). The data is not included in this repository. Download it and place it in:
 
 ```
 data/raw/Violence/
